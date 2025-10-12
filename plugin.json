@@ -1,0 +1,19 @@
+{
+  "IDAMetadataDescriptorVersion": 1,
+  "plugin": {
+    "name": "Driver Vuln Analyzer",
+    "entryPoint": "driver_vuln_analyzer_ida.py",
+    "categories": [
+      "vulnerability-research-and-exploit-development",
+      "malware-analysis",
+      "api-scripting-and-automation"
+    ],
+    "logoPath": "assets/logo.png",
+    "idaVersions": ">=9.0",
+    "description": "Windows driver triage: IOCTL extraction/decoding, sensitive API hits, METHOD_NEITHER detection, device names, and JSON report.",
+    "version": "0.1.0",
+    "author": "Joas Antonio dos Santos",
+    "url": "https://github.com/CyberSecurityUP/DriverVuln-Analyzer-IDA-Plugin",
+    "license": "MIT"
+  }
+}
