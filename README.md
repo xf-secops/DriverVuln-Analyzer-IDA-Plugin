@@ -52,6 +52,8 @@ driver-vuln-analyzer/
 
 <img width="1711" height="739" alt="image" src="https://github.com/user-attachments/assets/906fb463-995a-4668-870e-a5ee086d867c" />
 
+<img width="540" height="376" alt="image" src="https://github.com/user-attachments/assets/d52695da-fdbe-4bd5-b6cb-bbcd079c5b93" />
+
 
 ### Hotkeys
 
